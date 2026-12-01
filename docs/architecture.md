@@ -138,7 +138,7 @@ Note that `encrypted_uri`, `iv`, and `auth_tag` are stored together — GCM need
 ## 8. What I'd do as it scales (future)
 
 - **Query result caching** for templates run frequently against slow-changing data.
-- **Async/queued runs** for very large exports, so a heavy report doesn't block the request cycle (separating heavy work from fast serving — the same pattern I used in the GlamGuider comparison pipeline).
+- **Async/queued runs** for very large exports, so a heavy report doesn't block the request cycle (separating heavy work from fast serving — the same pattern I used in the Consumer platform comparison pipeline).
 - **Audit log** of who ran/exported what, for compliance.
 - **Read-replica targeting** so reporting load never touches the customer's primary.
 - **Scheduled reports** delivered on a cron, removing even the "click Run" step.
